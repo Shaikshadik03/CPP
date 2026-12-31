@@ -1,0 +1,25 @@
+Print your name, branch and college
+Add two numbers from user input
+Swap two numbers without a third variable
+Check even or odd
+Find the largest of 3 numbers
+Check leap year
+Grade from marks using if-else
+Simple calculator using switch
+Print 1 to N using a loop
+Sum of first N numbers
+Multiplication table of a number
+Factorial of a number
+Reverse a number
+Count digits in a number
+Check palindrome number
+Check prime number
+Fibonacci series up to N terms
+Print a star triangle pattern
+Largest and smallest in an array
+Sum and average of an array
+Count vowels in a string
+Swap two numbers using references
+Function overloading for area() of circle and rectangle
+Student class with input and display methods
+Constructor and destructor demo
